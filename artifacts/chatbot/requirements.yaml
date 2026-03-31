@@ -1,0 +1,17 @@
+packages:
+  "framer-motion": "For smooth, premium animations on chat bubbles and modals"
+  "clsx": "For conditional class merging"
+  "tailwind-merge": "For merging tailwind classes safely"
+  "lucide-react": "For beautiful UI icons"
+  "uuid": "For generating unique session IDs"
+  "@types/uuid": "Types for uuid"
+
+images:
+  - path: "artifacts/chatbot/public/images/auth-bg.png"
+    description: "A very subtle, abstract, minimalist gradient mesh in soft calming blues, teals, and white. Clean, professional, airy, blurred, high-key lighting."
+    aspect_ratio: "16:9"
+
+notes:
+  - "Assuming all @workspace/api-client-react hooks correctly send cookies via the custom fetch implementation"
+  - "Using wouter for fast, lightweight routing"
+  - "Session IDs are generated on the client and stored in sessionStorage to persist across page reloads during a single session"
